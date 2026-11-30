@@ -7,7 +7,12 @@ A smart pillbox for people on long-term medication. IPB sorts and dispenses pill
 
 ▶ **Demo video:** https://youtu.be/XBxOqpzMrxI
 
-> This is a showcase repository. It holds the project description only; the prototype code lived in the team's competition workspace.
+> Code from the competition prototype, collected from the team organization [coding101-Bioentry](https://github.com/coding101-Bioentry). API keys and database credentials were removed; set `OPENAI_API_KEY` / `SERPAPI_API_KEY` and `MONGO_URL` in your environment to run it.
+
+| Folder | What |
+|---|---|
+| [`voice-assistant/`](voice-assistant) | Python voice assistant, dose reminders, Arduino motor control, pill-image model (`my_model.keras`), demo persona and prescription data |
+| [`medapp/`](medapp) | MedApp caregiver web app: React client (`client/`) and Express + MongoDB API (`api/`) |
 
 ## Why
 

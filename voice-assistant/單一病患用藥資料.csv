@@ -1,0 +1,2 @@
+,Morning Intake Times,Morning Medication,Afternoon Intake Times,Afternoon Medication,Evening Intake Times,Evening Medication,Night Intake Times,Night Medication,
+Everyday,08:00:00,"['Sedative', 'Sleeping Pills', 'Vitamin', 'Calcium Supplement', 'Heart Medication']",13:00:00,"['Antibiotics', 'Pain Reliever', 'Cold Medicine']",18:00:00,['Antibiotics'],23:00:00,"['Calcium Supplement', 'Ibuprofen', 'Cold Medicine', 'Vitamin']", 
